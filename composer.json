@@ -1,0 +1,40 @@
+{
+    "name": "psc-acme/monitor-inventory",
+    "description": "Package monitor-inventory for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\MonitorInventory\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "webmozart/assert": "^1.0",
+        "psr/log": "^3.0",
+        "symfony/uid": "^7.0",
+        "symfony/http-kernel": "^6.2",
+        "doctrine/collections": "^2.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan-symfony": "^1.0",
+        "phpunit/phpunit": "^10.5"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
